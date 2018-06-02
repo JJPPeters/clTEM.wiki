@@ -1,5 +1,3 @@
-# overview
-
 Currently, the only supported file format are `.xyz` files. However, some modification are supported so that occupancy and thermal parameters can be supported.
 
 # basic `.xyz` files
